@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Model files (too large for git)
+model/*.h5
+model/*.hdf5
+model/*.pb
+model/*.tflite
+model/checkpoints/
+
+# Dataset files (too large)
+data/*.csv
+data/*.zip
+data/*.tar.gz
+data/images/
+data/train/
+data/test/
+data/val/
+
+# Session data
+sessions/*.csv
+sessions/*.json
+
+# Dashboard output
+dashboard_output/
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+training.log
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+temp_*/
+*.tmp
+test_image.jpg
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
+
+# Environment variables
+.env
+.env.local
+
+# Training outputs
+training.log
+*.pkl
+
+# Test outputs
+test_outputs/
+
